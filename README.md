@@ -1,42 +1,40 @@
+## Hi, I'm Gaurav 👋
 
+Android developer with 3 years of experience building consumer and enterprise apps in Kotlin and Jetpack Compose.
 
-<p align="center"> <img src="https://i.pinimg.com/564x/e9/fe/9e/e9fe9ec527346841327a10adb658ea04.jpg" alt="gaurav9359" /> </p>
-<br/>
+Currently at **Primetrace**, working on **Astro99** and **Tarot99**, two AI consultation apps with **10M+ downloads each** on Google Play, running at a crash rate under 0.01% and an ANR rate under 0.2%.
 
-<h1 align="center">Hi 👋, I'm Gaurav Sanjeev Pathak</h1>
-<br/>
-<h3 align="center">Innovative Web Developer and Coding Enthusiast from Incredible India!</h3>
+### What I work on
 
+- **Real-time features** - voice calling over WebSocket with a foreground service, and streaming AI chat
+- **Compose migration** - moving a large XML codebase to Jetpack Compose in incremental releases, with both UI stacks running side by side
+- **Stability and performance** - crash and ANR triage, cache-first loading for faster cold starts, memory leak fixes
+- **Payments and login** - subscriptions, free trials and autopay, one-tap login via Truecaller and WhatsApp OTP
+- **Play compliance and security** - target SDK upgrades, permissions audits, root detection, SSL pinning
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+Earlier at **Innovapptive**, I built **mRounds** and **mInspections**, offline-first enterprise apps for frontline workers in industrial plants, and won the company-wide hackathon with a PPE detection and permit compliance solution.
 
-<img align="right" alt="meme" width="190" src="https://i.pinimg.com/564x/c7/ad/9f/c7ad9f7dc972d38e9853257d92925a32.jpg">
+### Tech
 
-- 🔭 I’m currently working on **Full Stack Project**
+- **Languages:** Kotlin, Java
+- **UI:** Jetpack Compose, XML Views
+- **Architecture:** MVVM, Clean Architecture, Hilt
+- **Async and data:** Coroutines, Flow, Retrofit, OkHttp, Room, Realm, WebSocket, SSE
+- **Media:** Media3 / ExoPlayer
+- **Quality:** Firebase Crashlytics, Sentry, JUnit, Espresso
+- **Analytics:** Firebase, Amplitude, CleverTap, AppsFlyer
 
-- 🌱 I’m currently learning **Cloud**
+### Apps I've worked on
 
-- 👯 I’m looking to collaborate on **Full Stack Projects**
+| App | What it is |
+|---|---|
+| [Astro99](https://play.google.com/store/apps/details?id=com.digi.dost) | AI astrology consultations by voice and chat, 10M+ downloads |
+| [Tarot99](https://play.google.com/store/apps/details?id=ai.onlineastrology.tarot) | AI tarot readings and consultations, 10M+ downloads |
+| mRounds | Offline-first operator rounds app for industrial plants |
+| mInspections | Offline-first inspection app for frontline workers |
 
-- 💬 Ask me about **MERN, Full Stack, C++, DSA**
+Most of my work is in private company repositories. The repos here are personal projects and experiments.
 
-- 📫 How to reach me **gauravpathak9359@gmail.com**
+### Connect
 
-- ⚡ Fun fact **I enjoy adding humorous comments in my code to keep the developers who stumble upon it entertained.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/gaurav-sanjeev-pathak-2690a3219" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/gaurav-sanjeev-pathak-2690a3219" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/@pathakgs" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="@pathakgs" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/dark_king123" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="dark_king123" height="30" width="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/pathakgs" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="pathakgs" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://pugjs.org" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/pug.svg" alt="pug" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=gaurav9359&show_icons=true&locale=en&layout=compact" alt="gaurav9359" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=gaurav9359&show_icons=true&locale=en" alt="gaurav9359" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=gaurav9359&" alt="gaurav9359" /></p>
+[LinkedIn](https://www.linkedin.com/in/gaurav-sanjeev-pathak-2690a3219) · gauravpathak9359@gmail.com
