@@ -37,4 +37,4 @@ Most of my work is in private company repositories. The repos here are personal 
 
 ### Connect
 
-[LinkedIn](https://www.linkedin.com/in/gaurav-sanjeev-pathak-2690a3219) · gauravpathak9359@gmail.com
+[LinkedIn](https://www.linkedin.com/in/gaurav-pathak-2690a3219) · gauravpathak9359@gmail.com
